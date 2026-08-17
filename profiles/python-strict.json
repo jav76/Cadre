@@ -1,0 +1,10 @@
+{
+  "stack": "Python 3.10+, Standard Library / Modern Tooling",
+  "commands": "python -m unittest discover tests -v\nruff check .",
+  "style": "PEP 8 compliant, 100% type annotations (mypy/pyright strict), descriptive docstrings, snake_case functions/variables, PascalCase classes.",
+  "rules": "Prefer Python standard library when feasible. Use explicit exception hierarchy rather than catching generic Exception.",
+  "restricted": "__pycache__/, .pytest_cache/, .mypy_cache/, .ruff_cache/, dist/, build/, *.pyc",
+  "custom_sections": {
+    "python_guidelines": "Use dataclasses or pydantic for data structures. Avoid mutable default arguments in functions."
+  }
+}

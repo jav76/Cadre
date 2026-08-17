@@ -1,0 +1,10 @@
+{
+  "stack": "Node.js / TypeScript, Strict Mode, Modern ESM",
+  "commands": "npm run build\nnpm test\nnpx eslint .",
+  "style": "Strict TypeScript (noImplicitAny: true, strictNullChecks: true), avoid 'any', use PascalCase for types/interfaces, camelCase for variables/functions, explicit return types.",
+  "rules": "Use modern ECMAScript modules (ESM) and async/await with Promise-based APIs. Validate runtime types at boundaries using Zod or Valibot.",
+  "restricted": "node_modules/, dist/, coverage/, *.tsbuildinfo, .turbo/",
+  "custom_sections": {
+    "typescript_best_practices": "Favor immutable data structures (ReadonlyArray, Readonly<T>). Use discriminated unions for modeling polymorphic state."
+  }
+}

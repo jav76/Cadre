@@ -1,0 +1,7 @@
+{
+  "restricted": ".env*, *.pem, *.key, secrets/, credentials/, certificates/, .git/",
+  "rules": "Practice defense-in-depth. Validate and sanitize all external inputs at system boundaries. Never commit API keys, secrets, or access tokens in plaintext.",
+  "custom_sections": {
+    "security_and_compliance": "Follow principle of least privilege. Use parameterized queries for all database interactions to prevent injection. Ensure dependencies have no known vulnerabilities."
+  }
+}

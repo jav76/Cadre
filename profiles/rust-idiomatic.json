@@ -1,0 +1,10 @@
+{
+  "stack": "Rust (stable), Cargo toolchain, Clippy",
+  "commands": "cargo check\ncargo test\ncargo clippy --all-targets -- -D warnings",
+  "style": "Follow standard Rust API guidelines. Explicit Result<T, E> and Option<T> handling. Zero unwrap() or expect() in production code.",
+  "rules": "Design for memory safety and zero-cost abstractions. Document all unsafe blocks with clear safety invariants.",
+  "restricted": "target/, Cargo.lock (in libraries), *.rs.bk",
+  "custom_sections": {
+    "rust_conventions": "Derive Debug, Clone, and standard traits where appropriate. Use thiserror for library errors and anyhow for application binaries."
+  }
+}

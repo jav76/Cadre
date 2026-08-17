@@ -1,0 +1,10 @@
+{
+  "stack": "C11 (gnu11 extensions for core), C99 (for host/tools), GCC / Clang toolchain",
+  "commands": "make -j$(nproc)\nmake test",
+  "style": "4-space indentation (no tabs), snake_case identifiers, UPPER_SNAKE_CASE macros, right-aligned pointers (struct foo *ptr), no unnecessary typedefs for structs, always use curly braced blocks for if/for/while, ASCII characters only.",
+  "rules": "Comments must be sparse and explain the non-obvious 'why', never narrating the 'what'. Never reference removed code in comments. Avoid vertical alignment formatting to minimize diff blast radius. Never edit vendored 3rd-party code.",
+  "restricted": "3rdparty/, vendored/, bin/, build/, *.o, *.a, *.so",
+  "custom_sections": {
+    "c_systems_standards": "Avoid em-dashes or Unicode in source/docs unless essential. Space between keywords and parentheses (e.g. if (cond)). Ensure zero compilation warnings under -Wall -Wextra."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "rules": "Follow Test-Driven Development (TDD) principles: write failing unit/integration tests before implementing features or bugfixes. Maintain high code coverage across critical paths.",
+  "custom_sections": {
+    "testing_methodology": "Test behavior and contracts rather than internal implementation details. Maintain clean mock boundaries for external services. Ensure tests run fast and deterministically."
+  }
+}

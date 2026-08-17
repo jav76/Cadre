@@ -1,0 +1,10 @@
+{
+  "stack": "Go 1.22+, Standard Library Toolchain",
+  "commands": "go vet ./...\ngo test -v -race ./...",
+  "style": "Follow standard Go style (gofmt, Effective Go). Explicit error handling (if err != nil). Package names short and lowercase.",
+  "rules": "Favor standard library packages. Keep interfaces small and defined where consumed. Handle concurrency with goroutines and channels safely.",
+  "restricted": "vendor/, bin/, *.test, *.out",
+  "custom_sections": {
+    "go_conventions": "Use table-driven tests with t.Run for all subtests. Avoid package-level global variables."
+  }
+}

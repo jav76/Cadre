@@ -1,0 +1,7 @@
+{
+  "rules": "One logical change per commit (no multi-purpose 'and' commits). Keep diffs minimal, focused, and atomic.",
+  "git_conventions": "Subject format: '<area>: <Imperative summary>' (max 72 chars). The default is no commit body. A body is only earned when critical context lives outside the diff/repository (hardware contract, external protocol), capped at a 3-line hard maximum. Never narrate what the diff plainly shows.",
+  "custom_sections": {
+    "commit_message_discipline": "Re-read commit conventions before authoring each commit. Do not guess commit format from memory. Reject boilerplate explanations or recounting how a bug was tested."
+  }
+}

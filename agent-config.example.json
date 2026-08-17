@@ -1,0 +1,14 @@
+{
+  "name": "Cadre",
+  "stack": "Python 3.10+, Standard Library (argparse, dataclasses, json, pathlib), GitHub Actions",
+  "commands": "python -m unittest discover tests -v\npython scripts/render_agents.py --dry-run",
+  "style": "PEP 8 compliant, type annotations required, explicit exception handling, no external dependencies.",
+  "restricted": ".git/, __pycache__/, .pytest_cache/, dist/, build/, *.pyc",
+  "rules": "Maintain pure standard library implementation with zero external runtime dependencies. Ensure all specialized target generators maintain valid tool-specific formats.",
+  "architecture": "cadre/\n├── .github/workflows/          # GitHub Actions generation & test workflows\n│   ├── generate-agent-files.yml\n│   └── test-generator.yml\n├── scripts/                    # CLI engine and generators\n│   └── render_agents.py\n├── tests/                      # Automated unit test suite\n│   └── test_render_agents.py\n├── agent-config.example.json   # Template context configuration\n├── README.md                   # Project documentation & quickstart\n└── LICENSE                     # MIT License",
+  "git_conventions": "Semantic commit prefixes (feat:, fix:, refactor:, test:, chore:, docs:). Squash or rebase PRs before merging.",
+  "custom_sections": {
+    "security_and_privacy": "Never commit API keys, secrets, or sensitive tokens. Rely on environment variables and GitHub Secrets for CI/CD.",
+    "testing_standards": "All new features and target formatters must include comprehensive unit tests in tests/."
+  }
+}

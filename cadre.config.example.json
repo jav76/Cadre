@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "extends": [
+    "clean-code",
+    "security-hardened",
+    "python-strict"
+  ],
+  "name": "Cadre",
+  "commands": "python -m unittest discover tests -v\npython scripts/render_agents.py --dry-run",
+  "rules": "Maintain pure standard library implementation with zero external runtime dependencies.",
+  "architecture": "cadre/\n├── .github/workflows/          # GitHub Actions generation & test workflows\n├── profiles/                   # Preset preference profiles (clean-code, tdd, python-strict, etc.)\n├── scripts/                    # CLI engine and generators (render_agents.py)\n├── tests/                      # Automated unit test suite\n├── SKILL.md                    # Agent skill specification for AI assistants\n├── cadre.config.example.json   # Composable preference config example\n├── README.md                   # Project documentation & quickstart\n└── LICENSE                     # MIT License",
+  "custom_sections": {
+    "zero_dependency_directive": "Never add external third-party dependencies to the runtime engine."
+  }
+}

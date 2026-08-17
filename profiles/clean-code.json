@@ -1,0 +1,8 @@
+{
+  "style": "Write clean, readable, self-documenting code. Favor simplicity and modularity over clever abstractions. Follow DRY (Don't Repeat Yourself) and SOLID principles.",
+  "rules": "Keep functions small and focused on a single responsibility. Keep PRs and diffs atomic. Avoid dead code and unnecessary boilerplate.",
+  "git_conventions": "Follow conventional commits format: feat:, fix:, refactor:, test:, chore:, docs:, perf:, build:, ci:.",
+  "custom_sections": {
+    "code_quality_directives": "Refactor before adding new complexity. Preserve existing public APIs and docstrings unless explicitly asked to modify them."
+  }
+}
